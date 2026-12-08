@@ -2,7 +2,7 @@
 
 🎓 Final-year Software Development Student, Aspiring Database Developer, Building real-world applications.
 
-💻 Skilled in SQL, Web Development, Java and C#
+Skilled in c#, SQL, PHP, CSS, html, JavaScript, and Java 
 
 ## About Me
 
